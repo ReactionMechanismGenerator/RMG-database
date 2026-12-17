@@ -506,11 +506,38 @@ multiplicity [1]
     kinetics = None,
 )
 
+entry(
+    index = 38,
+    label = "O-H",
+    group =
+"""
+multiplicity [1]
+1 *1 Xv u0 p0 c0
+2 *2 O  u0 p2 cx {3,S}
+3 *3 H  u0 p0 c0 {2,S}
+""",
+    kinetics = None,
+)
+
+entry(
+    index = 39,
+    label = "C-H",
+    group =
+"""
+multiplicity [1]
+1 *1 Xv u0 p0 c0
+2 *2 C  u0 px cx {3,S}
+3 *3 H  u0 p0 c0 {2,S}
+""",
+    kinetics = None,
+)
+
 tree(
 """
 L1: AdsorbateVdW
     L2: H-H
     L2: O-R
+        L3: O-H
         L3: O-O
             L4: HO-OH
         L3: O-N
@@ -522,6 +549,7 @@ L1: AdsorbateVdW
             L4: O-C=R
             L4: O-C#R
     L2: C-R
+        L3: C-H
         L3: C-C
         L3: C-O
             L4: C-OH

@@ -30,18 +30,21 @@ entry(
     index = 2,
     label = "C=O;VacantSite",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.77,
-        E0 = (142.8, 'kJ/mol'),
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 1.230,
+        E0 = (150.05, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Default""",
+    shortDesc = u"""Co(0001) DFT, co_double_dissociation""",
     longDesc = u"""
-E0 and alpha are taken from Table 5 for Pt from Sutton and Vlachos, "Ethanol Activation on closed-packed surfaces", Industrial & Engineering Chemistry Research, 2015, 54, 4213-4225, DOI: 10.1021/ie5043374.
-Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
+Co(0001), BEEF-vdW, 3x3 slab. E0 (and alpha / w0) fitted to the DFT barriers of the 'co_double_dissociation' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 7, R2 = 0.939, MAE = 13.1 kJ/mol, max error = 28.6 kJ/mol.
+Generated 2026-12-16 by fts/kinetics/bep/write_family_rules.py from bep_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
 """
 )
 

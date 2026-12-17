@@ -9,99 +9,114 @@ entry(
     index = 1,
     label = "Abstracting;Donating",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.37,
-        E0 = (99.3, 'kJ/mol'),
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.306,
+        E0 = (115.68, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Default""",
+    shortDesc = u"""Co(0001) DFT, abs_all""",
     longDesc = u"""
-These numbers for the general BEP are from the abstraction reaction of C-H to C.
-BEP values from "Quantifying the Impact of Parametric Uncertainty on Automatic Mechanism Generation for CO2 Hydrogenation on Ni(111)", Kreitz et al., JACS Au, 2021, 1, 10, 1656-1673 DOI:10.1021/jacsau.1c00276
-Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
-    """,
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_all' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 33, R2 = 0.09, MAE = 28.304 kJ/mol, max error = 101.318 kJ/mol.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
 )
 
 entry(
     index = 2,
     label = "Abstracting;*R-H",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.37, 
-        E0 = (99.3, 'kJ/mol'), 
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.499,
+        E0 = (112.25, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Made up""",
+    shortDesc = u"""Co(0001) DFT, abs_r_h""",
     longDesc = u"""
-These numbers for the general BEP are from the abstraction reaction of C-H to C.
-BEP values from "Quantifying the Impact of Parametric Uncertainty on Automatic Mechanism Generation for CO2 Hydrogenation on Ni(111)", Kreitz et al., JACS Au, 2021, 1, 10, 1656-1673 DOI:10.1021/jacsau.1c00276
-Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
-    """
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_r_h' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 28, R2 = 0.353, MAE = 17.295 kJ/mol, max error = 60.929 kJ/mol.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
 )
 
 entry(
     index = 3,
     label = "O;*C-H",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.94,
-        E0 = (129.3, 'kJ/mol'),
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.349,
+        E0 = (108.63, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Default""",
+    shortDesc = u"""Co(0001) DFT, abs_o_ch""",
     longDesc = u"""
-These numbers for the BEP are from the abstraction reaction of C-H to O.
-BEP values from "Combined DFT, Microkinetic, and Experimental Study of Ethanol Steam Reforming on Pt", Sutton et al., The Journal of Physical Chemistry C, 2013, 117, 4691-4706, DOI:10.1021/jp312593u
-From Table 7 includes beta and alpha position. Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
-    """
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_o_ch' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 9, R2 = 0.725, MAE = 9.673 kJ/mol, max error = 20.441 kJ/mol, alpha mirror of abs_c_oh.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
 )
 
 entry(
     index = 4,
     label = "O;*OH",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.65, 
-        E0 = (15.4, 'kJ/mol'), 
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.500,
+        E0 = (63.00, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Default""",
+    shortDesc = u"""Co(0001) DFT, abs_o_oh""",
     longDesc = u"""
-These numbers for the BEP are from the abstraction reaction of O-H to O.
-BEP values from "Combined DFT, Microkinetic, and Experimental Study of Ethanol Steam Reforming on Pt", Sutton et al., The Journal of Physical Chemistry C, 2013, 117, 4691-4706, DOI:10.1021/jp312593u
-From Table 7 includes beta and alpha position. Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
-    """
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_o_oh' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 1, R2 = nan, MAE = 0.0 kJ/mol, max error = 0.0 kJ/mol, alpha fixed 0.5.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
 )
 
 entry(
     index = 5,
     label = "C;*C-H",
     kinetics = SurfaceArrheniusBEP(
-        A = (4.18e17, 'm^2/(mol*s)'),
-        n = 0,
-        alpha = 0.37,
-        E0 = (99.3, 'kJ/mol'),
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.645,
+        E0 = (125.39, 'kJ/mol'),
         Tmin = (200, 'K'),
         Tmax = (3000, 'K'),
     ),
     rank = 0,
-    shortDesc = u"""Default""",
+    shortDesc = u"""Co(0001) DFT, abs_c_ch""",
     longDesc = u"""
-These numbers for the general BEP are from the abstraction reaction of C-H to C.
-BEP values from "Quantifying the Impact of Parametric Uncertainty on Automatic Mechanism Generation for CO2 Hydrogenation on Ni(111)", Kreitz et al., JACS Au, 2021, 1, 10, 1656-1673 DOI:10.1021/jacsau.1c00276
-Pre-exponential coefficient is calculated from 1e13 s^-1 (standard guess from transition state theory) divided by 2.39e-9 mol cm^-2 (surface site density of Pt(111)
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_c_ch' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 18, R2 = 0.524, MAE = 18.744 kJ/mol, max error = 53.431 kJ/mol.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
 """
 )
 
@@ -148,5 +163,74 @@ https://doi.org/10.1021/acscatal.8b04251
 
 and the current manuscript in progress by Badger et al. looking at the effects
 of NO on the light out curves for hydrocarbons.
+"""
+)
+
+entry(
+    index = 8,
+    label = "C;*OH",
+    kinetics = SurfaceArrheniusBEP(
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.651,
+        E0 = (108.63, 'kJ/mol'),
+        Tmin = (200, 'K'),
+        Tmax = (3000, 'K'),
+    ),
+    rank = 0,
+    shortDesc = u"""Co(0001) DFT, abs_c_oh""",
+    longDesc = u"""
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_c_oh' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 9, R2 = 0.725, MAE = 9.673 kJ/mol, max error = 20.441 kJ/mol.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
+)
+
+entry(
+    index = 9,
+    label = "C;*C-OH",
+    kinetics = SurfaceArrheniusBEP(
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.743,
+        E0 = (210.17, 'kJ/mol'),
+        Tmin = (200, 'K'),
+        Tmax = (3000, 'K'),
+    ),
+    rank = 0,
+    shortDesc = u"""Co(0001) DFT, abs_c_coh""",
+    longDesc = u"""
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_c_coh' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 4, R2 = 0.823, MAE = 13.446 kJ/mol, max error = 26.892 kJ/mol.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
+"""
+)
+
+entry(
+    index = 10,
+    label = "C;*C-C",
+    kinetics = SurfaceArrheniusBEP(
+        A = (3.259e+21, 'cm^2/(mol*s)'),
+        n = 0.0,
+        alpha = 0.743,
+        E0 = (213.71, 'kJ/mol'),
+        Tmin = (200, 'K'),
+        Tmax = (3000, 'K'),
+    ),
+    rank = 0,
+    shortDesc = u"""Co(0001) DFT, abs_c_cc""",
+    longDesc = u"""
+Co(0001), BEEF-vdW, 3x3x4 slab, CI-NEB (Badger, Kreitz, Goldsmith, abstraction reactions).
+E0 (and alpha / w0) fitted to the DFT barriers of the 'abs_c_cc' reaction set
+(dHrxn at 298 K from surfaceThermoCo0001), BEP fit: n = 1, R2 = nan, MAE = 0.0 kJ/mol, max error = 0.0 kJ/mol, alpha fixed abs_c_coh.
+Generated 2026-12-08 by fts/kinetics/bep/write_family_rules.py from abstraction/abstraction_fits.csv.
+Pre-exponential coefficient is 1e13 s^-1 divided by the Co(0001) site density (3.068e-09 mol cm^-2)
+to the power (number of surface reactants - 1).
 """
 )

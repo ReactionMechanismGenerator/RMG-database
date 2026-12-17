@@ -589,3 +589,18 @@ u"""
 CO binds in a monodentate configuration
 """,
 )
+
+entry(
+    label = "H2X",
+    species =
+"""
+1 H u0 p0 c0 {2,S} 
+2 H u0 p0 c0 {1,S} 
+3 X u0 p0 c0 
+""",
+    shortDesc = u"""""",
+    longDesc =
+u"""
+H2 adsorbs dissociatively
+""",
+)
