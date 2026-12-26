@@ -495,9 +495,9 @@ entry(
         l_h = -8.045,
         a_h = -9.599,
         c_h = -2.345,
-        A = 15.312,
-        B = -41.12,
-        C = -3.919,
+        A = -8.991,
+        B = 870.2,
+        C = -0.2805,
         D = 0,
         E = 0,
         alpha = 0.1,
@@ -511,7 +511,7 @@ entry(
     longDesc =
 u"""
 The source of the Abarham and Mintz parameters is unknown.
-Viscosity parameters (A, B, C, D, E): the DIPPR
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
@@ -1780,9 +1780,9 @@ entry(
         l_h = None,
         a_h = None,
         c_h = None,
-        A = -8.134,
-        B = 509.78,
-        C = -1.5324,
+        A = -1.0598,
+        B = 520.68,
+        C = -1.4961,
         D = 0,
         E = 0,
         alpha = None,
@@ -1802,8 +1802,7 @@ entry(
 u"""
 Abraham parameters: fitted by Chung, Y., Vermeire, F. H., Wu, H., Walker, P. J., Abraham, M. H., 
 & Green, W. H. (2022). J. Chem. Inf. Model, 62(3), 433-446.
-Viscosity parameters (A, B, C, D, E): Viswanath, D. S., Ghosh, T. K., Prasad, D. H. L., Dutt, N. V. K.,
-Rani, K. Y. (2007) Viscosity of Liquids. Springer, The Netherlands: Dordrecht.
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
@@ -1956,9 +1955,9 @@ entry(
         l_h = -9.03846,
         a_h = -12.90418,
         c_h = -5.28551,
-        A = -20.611,
-        B = 1656.5,
-        C = 1.4415,
+        A = 0.15772,
+        B = 540.5,
+        C = -1.6075,
         D = 0,
         E = 0,
         alpha = None,
@@ -1978,8 +1977,7 @@ entry(
 u"""
 Abraham and Mintz parameters: fitted by Chung, Y., Vermeire, F. H., Wu, H., Walker, P. J., Abraham, M. H., 
 & Green, W. H. (2022). J. Chem. Inf. Model, 62(3), 433-446.
-Viscosity parameters (A, B, C, D, E): Viswanath, D. S., Ghosh, T. K., Prasad, D. H. L., Dutt, N. V. K.,
-Rani, K. Y. (2007) Viscosity of Liquids. Springer, The Netherlands: Dordrecht.
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
@@ -3962,7 +3960,7 @@ entry(
         c_h = -5.88329,
         A = -14.918,
         B = 1023.4,
-        C = 0.05961,
+        C = 0.5961,
         D = 0,
         E = 0,
         alpha = None,
@@ -3981,8 +3979,7 @@ entry(
 u"""
 Abraham and Mintz parameters: fitted by Chung, Y., Vermeire, F. H., Wu, H., Walker, P. J., Abraham, M. H., 
 & Green, W. H. (2022). J. Chem. Inf. Model, 62(3), 433-446.
-Viscosity parameters (A, B, C, D, E): Viswanath, D. S., Ghosh, T. K., Prasad, D. H. L., Dutt, N. V. K.,
-Rani, K. Y. (2007) Viscosity of Liquids. Springer, The Netherlands: Dordrecht.
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
@@ -5229,11 +5226,11 @@ entry(
         l_h = -7.16221,
         a_h = -29.49074,
         c_h = -5.30108,
-        A = -62.009,
-        B = 447.02,
-        C = 7.2515,
-        D = 0,
-        E = 0,
+        A = 40.153,
+        B = -912.39,
+        C = -7.5664,
+        D = 1.6873e+24,
+        E = -10,
         alpha = None,
         beta = None,
         eps = None,
@@ -5250,8 +5247,7 @@ entry(
 u"""
 Abraham and Mintz parameters: fitted by Chung, Y., Vermeire, F. H., Wu, H., Walker, P. J., Abraham, M. H., 
 & Green, W. H. (2022). J. Chem. Inf. Model, 62(3), 433-446.
-Viscosity parameters (A, B, C, D, E): Viswanath, D. S., Ghosh, T. K., Prasad, D. H. L., Dutt, N. V. K.,
-Rani, K. Y. (2007) Viscosity of Liquids. Springer, The Netherlands: Dordrecht.
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
@@ -5561,9 +5557,9 @@ entry(
         l_h = None,
         a_h = None,
         c_h = None,
-        A = -9.647,
-        B = 983.0,
-        C = -0.01928,
+        A = -11.91,
+        B = 1094.9,
+        C = 0.13825,
         D = 0,
         E = 0,
         alpha = None,
@@ -5582,8 +5578,7 @@ entry(
 u"""
 Abraham parameters: fitted by Chung, Y., Vermeire, F. H., Wu, H., Walker, P. J., Abraham, M. H., 
 & Green, W. H. (2022). J. Chem. Inf. Model, 62(3), 433-446.
-Viscosity parameters (A, B, C, D, E): Viswanath, D. S., Ghosh, T. K., Prasad, D. H. L., Dutt, N. V. K.,
-Rani, K. Y. (2007) Viscosity of Liquids. Springer, The Netherlands: Dordrecht.
+Viscosity parameters (A, B, C, D, E): the DIPPR, as given in Perry's Chemical Engineers' Handbook, 8th edition (2008), Table 2-313.
 """,
 )
 
